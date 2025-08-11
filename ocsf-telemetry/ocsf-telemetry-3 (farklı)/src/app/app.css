@@ -1,0 +1,13 @@
+.mock-generator-container {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+input {
+  margin-left: 0.5rem;
+}

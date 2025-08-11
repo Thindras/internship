@@ -1,0 +1,12 @@
+@import './styles/themes.css';
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Örnek: bir tabloya tema etkisi */
+.styled-table thead tr {
+  background-color: var(--primary-color);
+}

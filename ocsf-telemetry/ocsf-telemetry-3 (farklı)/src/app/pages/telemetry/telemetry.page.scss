@@ -1,0 +1,207 @@
+/* Temel düzen ve font */
+.telemetry-container {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: var(--text-color);
+  margin-bottom: 30px;
+}
+
+/* Kontrol ve filtreleme alanı */
+.controls {
+  background-color: var(--card-background);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+/* Genel grup stilleri */
+.control-group,
+.filter-group,
+.pie-filter-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex: 1;
+  min-width: 280px;
+}
+
+/* Input ve select elementleri */
+.input-group,
+.filters,
+.download-buttons,
+.filter-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Filtre satırı yatay düzen için */
+.filter-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.input-group label,
+.filters label {
+  color: var(--text-color);
+  font-weight: bold;
+}
+
+.input-group input[type="number"],
+.filters select,
+.filter-row input[type="date"],
+.filter-row select {
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  width: 100%;
+}
+
+/* Buton stilleri */
+.input-group button,
+.download-buttons button,
+.filter-row button {
+  padding: 10px 15px;
+  background-color: var(--primary-color);
+  color: var(--bg-color); 
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  width: 100%;
+}
+
+.input-group button:hover,
+.download-buttons button:hover,
+.filter-row button:hover {
+  background-color: var(--primary-color-dark);
+  color: var(--bg-color); 
+}
+
+.input-group button:disabled,
+.download-buttons button:disabled,
+.filter-row button:disabled {
+  background-color: #ccc;
+  color: #666;
+  cursor: not-allowed;
+}
+
+/* Hata mesajı */
+.error-message {
+  color: red;
+  margin-top: 10px;
+  font-weight: bold;
+  flex: 1 1 100%;
+}
+
+/* Grafik konteynerleri */
+.charts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 20px;
+}
+
+.chart-card {
+  background-color: var(--card-background);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.chart-card h2 {
+  color: var(--text-color);
+  margin-bottom: 20px;
+}
+
+.chart {
+  width: 100%;
+  height: 400px;
+}
+
+/* Pie Chart Filtreleme CSS'i */
+.pie-filter-section {
+  background-color: var(--card-background);
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.pie-filter-section h3 {
+  color: var(--text-color);
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+.pie-label-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 8px;
+  max-height: 200px;
+  overflow-y: hidden;
+  transition: max-height 0.3s ease-in-out;
+}
+
+.pie-label-list.show-all {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.pie-label-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-color);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pie-label-item input[type="checkbox"] {
+  accent-color: var(--primary-color);
+}
+
+/* Clear Filters butonu için özel stil */
+.clear-filters-button {
+    background-color: #dc3545; 
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: none;
+    margin-top: 10px;
+    width: auto;
+    align-self: center;
+}
+
+.clear-filters-button:hover {
+    background-color: #c82333; 
+}
+
+/* Responsive düzenlemeler */
+@media (max-width: 768px) {
+  .charts-container {
+    grid-template-columns: 1fr;
+  }
+  .control-group, .filter-group, .pie-filter-section {
+      min-width: unset;
+      width: 100%;
+  }
+}

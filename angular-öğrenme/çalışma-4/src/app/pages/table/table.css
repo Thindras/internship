@@ -1,0 +1,13 @@
+.table-wrapper {
+  max-width: 800px;
+  margin: auto;
+}
+
+.card {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.table tbody tr:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}

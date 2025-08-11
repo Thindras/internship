@@ -1,0 +1,48 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --primary-color: #0b5ed7;
+  --primary-color-dark: #084298;
+  --card-background: #f8f9fa;
+  --border-color: #dee2e6;
+  --shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Dark Theme */
+.theme-dark {
+  --bg-color: #1e1e1e;
+  --text-color: #ffffff;
+  --primary-color: #bb86fc;
+  --primary-color-dark: #8b4edc;
+  --card-background: #2d2d2d;
+  --border-color: #444;
+  --shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Blue Theme */
+.theme-blue {
+  --bg-color: #e3f2fd;
+  --text-color: #0d47a1;
+  --primary-color: #2196f3;
+  --primary-color-dark: #1976d2;
+  --card-background: #bbdefb;
+  --border-color: #90caf9;
+  --shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Green Theme */
+.theme-green {
+  --bg-color: #e8f5e9;
+  --text-color: #1b5e20;
+  --primary-color: #66bb6a;
+  --primary-color-dark: #388e3c;
+  --card-background: #c8e6c9;
+  --border-color: #a5d6a7;
+  --shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

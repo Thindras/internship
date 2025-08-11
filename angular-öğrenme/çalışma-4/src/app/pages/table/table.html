@@ -1,0 +1,27 @@
+<div class="container py-4 d-flex justify-content-center">
+  <div class="card shadow rounded-4" style="max-width: 800px; width: 100%; background-color: rgba(255, 255, 255, 0.683);">
+    <div class="card-header text-white fw-bold text-center" style="background-color: var(--primary-color);">
+      <h4 class="mb-0">{{ 'TABLE' | translate }}</h4>
+    </div>
+    <div class="card-body p-4">
+      <div class="table-responsive">
+        <table class="table table-hover align-middle text-center">
+          <thead class="table-light">
+            <tr>
+              <th>{{ 'NAME' | translate }}</th>
+              <th>{{ 'SURNAME' | translate }}</th>
+              <th>{{ 'AGE' | translate }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let item of data">
+              <td>{{ item.ad }}</td>
+              <td>{{ item.soyad }}</td>
+              <td>{{ item.yas }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

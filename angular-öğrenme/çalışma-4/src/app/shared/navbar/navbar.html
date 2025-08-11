@@ -1,0 +1,40 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-gradient-custom shadow-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">StajProje</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" title="Toggle navigation" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/table" routerLinkActive="active">{{ 'TABLE' | translate }}</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/chart" routerLinkActive="active">{{ 'CHART' | translate }}</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/todoapp" routerLinkActive="active">{{ 'TODO' | translate }}</a>
+        </li>
+        <li class="nav-item">
+  <a class="nav-link" routerLink="/button-demo" routerLinkActive="active">{{ 'BUTTONS' | translate }}</a>
+</li>
+
+      </ul>
+
+      <div class="d-flex align-items-center gap-2">
+        <button class="btn btn-outline-light btn-sm" (click)="switchLang('tr')">TR</button>
+        <button class="btn btn-outline-light btn-sm" (click)="switchLang('en')">EN</button>
+
+        <select class="form-select form-select-sm" (change)="onThemeChange($event)" title="Select theme">
+          <option value="theme-light">☀️ Light</option>
+          <option value="theme-dark">🌙 Dark</option>
+          <option value="theme-blue">🔵 Blue</option>
+          <option value="theme-green">🟢 Green</option>
+          <option value="theme-background">🏞️ Background</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</nav>

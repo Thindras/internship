@@ -1,0 +1,23 @@
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+
+import { LineChartPage } from './line-chart-page';
+
+describe('LineChartPage', () => {
+  let component: LineChartPage;
+  let fixture: ComponentFixture<LineChartPage>;
+
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [LineChartPage]
+    })
+    .compileComponents();
+
+    fixture = TestBed.createComponent(LineChartPage);
+    component = fixture.componentInstance;
+    fixture.detectChanges();
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});

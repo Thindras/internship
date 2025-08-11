@@ -1,0 +1,23 @@
+<table>
+    <tr>
+        <td>
+            {{courseName}}
+        </td>
+        <td>
+            {{productPrice}}
+        </td>
+        <td>
+            <button (click)="showWelcomeMessage()">Show Message</button>
+        </td>
+        <td>
+            <button (click)="changeCourseName()">Change Course</button>
+        </td>
+        <td>
+            <select (change)="onCityChange()">
+                <option value="">Ankara</option>
+                <option value="">Mersin</option>
+                <option value="">Hatay</option>
+            </select>
+        </td>
+    </tr>
+</table>

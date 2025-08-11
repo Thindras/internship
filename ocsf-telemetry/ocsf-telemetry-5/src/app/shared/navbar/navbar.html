@@ -1,0 +1,21 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-gradient-custom shadow-sm">
+  <div class="container-fluid">
+
+    <div class="d-flex align-items-center gap-3">
+      <a class="navbar-brand mb-0 h1" routerLink="/">TelemetryApp</a>
+      <a class="navbar-brand mb-0 h1" routerLink="/data-generator">Veri Üretici</a>
+    </div>
+
+    <div class="d-flex align-items-center gap-2">
+      <button class="btn btn-outline-light btn-sm" (click)="switchLang('tr')">TR</button>
+      <button class="btn btn-outline-light btn-sm" (click)="switchLang('en')">EN</button>
+
+      <select class="form-select form-select-sm" (change)="onThemeChange($event)" title="Select theme">
+        <option value="theme-light">☀️ Light</option>
+        <option value="theme-dark">🌙 Dark</option>
+        <option value="theme-blue">🔵 Blue</option>
+        <option value="theme-green">🟢 Green</option>
+      </select>
+    </div>
+  </div>
+</nav>

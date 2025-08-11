@@ -1,0 +1,35 @@
+input[type="file"] {
+  max-width: 300px;
+  margin: auto;
+}
+
+canvas {
+  max-width: 800px;
+  margin: auto;
+  display: block;
+}
+
+.chart-heatmap {
+  max-width: 900px;
+  margin: auto;
+}
+
+select, input[type="date"] {
+  min-width: 140px;
+}
+
+.badge {
+  font-size: 0.85rem;
+  padding: 0.35em 0.65em;
+}
+
+.alert {
+  max-width: 500px;
+  margin: 0 auto 1rem;
+}
+
+.echart {
+  width: 100%;
+  min-height: 400px;
+}
+

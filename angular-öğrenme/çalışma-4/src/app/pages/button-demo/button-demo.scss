@@ -1,0 +1,10 @@
+@use '../../../styles/buttons' as *;
+
+
+.container {
+  text-align: center;
+
+  button {
+    min-width: 120px;
+  }
+}

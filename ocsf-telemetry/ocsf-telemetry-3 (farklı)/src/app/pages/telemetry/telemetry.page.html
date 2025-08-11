@@ -1,0 +1,111 @@
+<app-navbar></app-navbar>
+
+<div class="telemetry-container">
+  <h1>{{ 'OCSF_TELEMETRY_DASHBOARD' | translate }}</h1>
+
+  <div class="controls">
+    <!-- Veri Üretme ve İndirme Butonları -->
+    <div class="control-group">
+      <div class="input-group">
+        <label for="generateCount">{{ 'GENERATE_DATA_COUNT' | translate}}</label>
+        <input type="number" id="generateCount" [(ngModel)]="generateCount" min="1" />
+        <button (click)="generate()">{{'GENERATE_DATA_UPDATE_CHARTS' | translate }}</button>
+      </div>
+
+      <div class="download-buttons">
+        <button (click)="downloadGeneratedJSON()" [disabled]="rawData.length === 0">{{'DOWNLOAD_JSON' | translate}}</button>
+        <button (click)="downloadGeneratedCSV()" [disabled]="rawData.length === 0">{{'DOWNLOAD_CSV' | translate}}</button>
+        <button (click)="downloadPDF()" [disabled]="rawData.length === 0">{{'DOWNLOAD_PDF' | translate }}</button>
+      </div>
+    </div>
+
+    <div *ngIf="errorMessage" class="error-message">{{ errorMessage }}</div>
+
+    <!-- Kategori ve Sınıf Filtreleri -->
+    <div class="filter-group">
+      <div class="filters">
+        <label for="categoryFilter">{{'CATEGORY_FILTER' | translate }}</label>
+        <select id="categoryFilter" [(ngModel)]="selectedCategory" (change)="onFilterChange()">
+          <option *ngFor="let cat of uniqueCategories" [value]="cat">{{ cat }}</option>
+        </select>
+      </div>
+
+      <div class="filters">
+        <label for="nameFilter">{{'CLASS_FILTER' | translate }}</label>
+        <select id="nameFilter" [(ngModel)]="selectedName" (change)="onFilterChange()">
+          <option *ngFor="let name of uniqueNames" [value]="name">{{ name }}</option>
+        </select>
+      </div>
+
+      <div class="filter-row">
+        <div class="filters">
+          <label for="dateFrom">{{'START_DATE' | translate }}</label>
+          <input type="date" id="dateFrom" [(ngModel)]="filter.dateFrom" (change)="onFilterChange()" />
+        </div>
+        <div class="filters">
+          <label for="dateTo">{{'END_DATE' | translate }}</label>
+          <input type="date" id="dateTo" [(ngModel)]="filter.dateTo" (change)="onFilterChange()" />
+        </div>
+        <div class="filters">
+          <label for="srcIpFilter">{{'SOURCE_IP' | translate }}</label>
+          <select id="srcIpFilter" [(ngModel)]="filter.src_ip" (change)="onFilterChange()">
+            <option *ngFor="let ip of uniqueSrcIps" [value]="ip">{{ ip }}</option>
+          </select>
+        </div>
+        <div class="filters">
+          <label for="userFilter">{{'USER' | translate }}</label>
+          <select id="userFilter" [(ngModel)]="filter.user" (change)="onFilterChange()">
+            <option *ngFor="let user of uniqueUsers" [value]="user">{{ user }}</option>
+          </select>
+        </div>
+        <div class="filters">
+          <label for="severityFilter">{{'SEVERITY' | translate }}</label>
+          <select id="severityFilter" [(ngModel)]="filter.severity" (change)="onFilterChange()">
+            <option *ngFor="let severity of uniqueSeverities" [value]="severity">{{ severity }}</option>
+          </select>
+        </div>
+        <button class="clear-filters-button" (click)="resetFilters()">{{'CLEAR_FILTERS' | translate }}</button>
+      </div>
+    </div>
+
+    <!-- Pie Chart Filtreleme -->
+    <div class="pie-filter-section">
+      <h3>{{'FILTER_EVENT_CLASSES_PIE_CHART' | translate }}</h3>
+      <button (click)="toggleAllPieLabels()">{{ showAllPieLabels ? ('SHOW_SELECTED_ONLY' | translate ) : ('SHOW_ALL' | translate ) }}</button>
+      <div class="pie-label-list" [class.show-all]="showAllPieLabels">
+        <div *ngFor="let label of allPieLabels" class="pie-label-item">
+          <input
+            type="checkbox"
+            [id]="'checkbox-' + label"
+            [checked]="selectedPieLabels.includes(label)"
+            (change)="togglePieLabel(label)"
+          />
+          <label [for]="'checkbox-' + label">{{ label }}</label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="charts-container">
+    <div class="chart-card">
+      <h2>{{'EVENT_VOLUME_OVER_TIME' | translate }}</h2>
+      <div echarts [options]="lineChartOptions" class="chart"></div>
+    </div>
+
+    <div class="chart-card">
+      <h2>{{'EVENT_CLASS_DISTRIBUTION' | translate }}</h2>
+      <div echarts [options]="pieChartOptions" class="chart"></div>
+    </div>
+
+    <div class="chart-card">
+      <h2>{{'EVENT_DENSITY_DAY_HOUR' | translate }}</h2>
+      <div echarts [options]="heatmapOptions" class="chart"></div>
+    </div>
+
+    <div class="chart-card">
+      <h2>{{'SOURCE_IP_DISTRIBUTION_TOP_10' | translate }}</h2>
+      <div echarts [options]="barChartOptions" class="chart"></div>
+    </div>
+  </div>
+
+</div>

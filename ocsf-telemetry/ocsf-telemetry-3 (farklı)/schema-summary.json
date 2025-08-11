@@ -1,0 +1,513 @@
+[
+  {
+    "class_uid": 3,
+    "name": "api_activity",
+    "category": "application",
+    "caption": "API Activity",
+    "file": "events/application/api_activity.json"
+  },
+  {
+    "class_uid": 8,
+    "name": "application_error",
+    "category": "application",
+    "caption": "Application Error",
+    "file": "events/application/application_error.json"
+  },
+  {
+    "class_uid": 2,
+    "name": "application_lifecycle",
+    "category": "application",
+    "caption": "Application Lifecycle",
+    "file": "events/application/application_lifecycle.json"
+  },
+  {
+    "class_uid": 5,
+    "name": "datastore_activity",
+    "category": "application",
+    "caption": "Datastore Activity",
+    "file": "events/application/datastore_activity.json"
+  },
+  {
+    "class_uid": 6,
+    "name": "file_hosting",
+    "category": "application",
+    "caption": "File Hosting Activity",
+    "file": "events/application/file_hosting.json"
+  },
+  {
+    "class_uid": 7,
+    "name": "scan_activity",
+    "category": "application",
+    "caption": "Scan Activity",
+    "file": "events/application/scan_activity.json"
+  },
+  {
+    "class_uid": 1,
+    "name": "web_resources_activity",
+    "category": "application",
+    "caption": "Web Resources Activity",
+    "file": "events/application/web_resources_activity.json"
+  },
+  {
+    "class_uid": 4,
+    "name": "web_resource_access_activity",
+    "category": "application",
+    "caption": "Web Resource Access Activity",
+    "file": "events/application/web_resource_access_activity.json"
+  },
+  {
+    "class_uid": 9,
+    "name": "admin_group_query",
+    "category": "discovery_result",
+    "caption": "Admin Group Query",
+    "file": "events/discovery/admin_group_query.json"
+  },
+  {
+    "class_uid": 23,
+    "name": "cloud_resources_inventory_info",
+    "category": "discovery",
+    "caption": "Cloud Resources Inventory Info",
+    "file": "events/discovery/cloud_resources_inventory_info.json"
+  },
+  {
+    "class_uid": 2,
+    "name": "config_state",
+    "category": "discovery",
+    "caption": "Device Config State",
+    "file": "events/discovery/config_state.json"
+  },
+  {
+    "class_uid": 19,
+    "name": "device_config_state_change",
+    "category": "discovery",
+    "caption": "Device Config State Change",
+    "file": "events/discovery/device_config_state_change.json"
+  },
+  {
+    "class_uid": 40,
+    "name": "evidence_info",
+    "category": "discovery_result",
+    "caption": "Live Evidence Info",
+    "file": "events/discovery/evidence_info.json"
+  },
+  {
+    "class_uid": 7,
+    "name": "file_query",
+    "category": "discovery_result",
+    "caption": "File Query",
+    "file": "events/discovery/file_query.json"
+  },
+  {
+    "class_uid": 8,
+    "name": "folder_query",
+    "category": "discovery_result",
+    "caption": "Folder Query",
+    "file": "events/discovery/folder_query.json"
+  },
+  {
+    "class_uid": 1,
+    "name": "inventory_info",
+    "category": "discovery",
+    "caption": "Device Inventory Info",
+    "file": "events/discovery/inventory_info.json"
+  },
+  {
+    "class_uid": 10,
+    "name": "job_query",
+    "category": "discovery_result",
+    "caption": "Job Query",
+    "file": "events/discovery/job_query.json"
+  },
+  {
+    "class_uid": 6,
+    "name": "kernel_object_query",
+    "category": "discovery_result",
+    "caption": "Kernel Object Query",
+    "file": "events/discovery/kernel_object_query.json"
+  },
+  {
+    "class_uid": 11,
+    "name": "module_query",
+    "category": "discovery_result",
+    "caption": "Module Query",
+    "file": "events/discovery/module_query.json"
+  },
+  {
+    "class_uid": 13,
+    "name": "networks_query",
+    "category": "discovery_result",
+    "caption": "Networks Query",
+    "file": "events/discovery/networks_query.json"
+  },
+  {
+    "class_uid": 12,
+    "name": "network_connection_query",
+    "category": "discovery_result",
+    "caption": "Network Connection Query",
+    "file": "events/discovery/network_connection_query.json"
+  },
+  {
+    "class_uid": 21,
+    "name": "osint_inventory_info",
+    "category": "discovery",
+    "caption": "OSINT Inventory Info",
+    "file": "events/discovery/osint_inventory_info.json"
+  },
+  {
+    "class_uid": 4,
+    "name": "patch_state",
+    "category": "discovery",
+    "caption": "Operating System Patch State",
+    "file": "events/discovery/patch_state.json"
+  },
+  {
+    "class_uid": 14,
+    "name": "peripheral_device_query",
+    "category": "discovery_result",
+    "caption": "Peripheral Device Query",
+    "file": "events/discovery/peripheral_device_query.json"
+  },
+  {
+    "class_uid": 15,
+    "name": "process_query",
+    "category": "discovery_result",
+    "caption": "Process Query",
+    "file": "events/discovery/process_query.json"
+  },
+  {
+    "class_uid": 16,
+    "name": "service_query",
+    "category": "discovery_result",
+    "caption": "Service Query",
+    "file": "events/discovery/service_query.json"
+  },
+  {
+    "class_uid": 17,
+    "name": "session_query",
+    "category": "discovery_result",
+    "caption": "User Session Query",
+    "file": "events/discovery/session_query.json"
+  },
+  {
+    "class_uid": 20,
+    "name": "software_info",
+    "category": "discovery",
+    "caption": "Software Inventory Info",
+    "file": "events/discovery/software_info.json"
+  },
+  {
+    "class_uid": 22,
+    "name": "startup_item_query",
+    "category": "discovery_result",
+    "caption": "Startup Item Query",
+    "file": "events/discovery/startup_item_query.json"
+  },
+  {
+    "class_uid": 3,
+    "name": "user_inventory",
+    "category": "discovery",
+    "caption": "User Inventory Info",
+    "file": "events/discovery/user_inventory.json"
+  },
+  {
+    "class_uid": 18,
+    "name": "user_query",
+    "category": "discovery_result",
+    "caption": "User Query",
+    "file": "events/discovery/user_query.json"
+  },
+  {
+    "class_uid": 7,
+    "name": "application_security_posture_finding",
+    "category": "finding",
+    "caption": "Application Security Posture Finding",
+    "file": "events/findings/application_security_posture_finding.json"
+  },
+  {
+    "class_uid": 3,
+    "name": "compliance_finding",
+    "category": "finding",
+    "caption": "Compliance Finding",
+    "file": "events/findings/compliance_finding.json"
+  },
+  {
+    "class_uid": 6,
+    "name": "data_security_finding",
+    "category": "finding",
+    "caption": "Data Security Finding",
+    "file": "events/findings/data_security_finding.json"
+  },
+  {
+    "class_uid": 4,
+    "name": "detection_finding",
+    "category": "finding",
+    "caption": "Detection Finding",
+    "file": "events/findings/detection_finding.json"
+  },
+  {
+    "class_uid": 5,
+    "name": "incident_finding",
+    "category": "findings",
+    "caption": "Incident Finding",
+    "file": "events/findings/incident_finding.json"
+  },
+  {
+    "class_uid": 1,
+    "name": "security_finding",
+    "category": "findings",
+    "caption": "Security Finding",
+    "file": "events/findings/security_finding.json"
+  },
+  {
+    "class_uid": 2,
+    "name": "vulnerability_finding",
+    "category": "finding",
+    "caption": "Vulnerability Finding",
+    "file": "events/findings/vulnerability_finding.json"
+  },
+  {
+    "class_uid": 1,
+    "name": "account_change",
+    "category": "iam",
+    "caption": "Account Change",
+    "file": "events/iam/account_change.json"
+  },
+  {
+    "class_uid": 2,
+    "name": "authentication",
+    "category": "iam",
+    "caption": "Authentication",
+    "file": "events/iam/authentication.json"
+  },
+  {
+    "class_uid": 3,
+    "name": "authorize_session",
+    "category": "iam",
+    "caption": "Authorize Session",
+    "file": "events/iam/authorize_session.json"
+  },
+  {
+    "class_uid": 4,
+    "name": "entity_management",
+    "category": "iam",
+    "caption": "Entity Management",
+    "file": "events/iam/entity_management.json"
+  },
+  {
+    "class_uid": 6,
+    "name": "group_management",
+    "category": "iam",
+    "caption": "Group Management",
+    "file": "events/iam/group_management.json"
+  },
+  {
+    "class_uid": 5,
+    "name": "user_access",
+    "category": "iam",
+    "caption": "User Access Management",
+    "file": "events/iam/user_access.json"
+  },
+  {
+    "class_uid": 4,
+    "name": "dhcp_activity",
+    "category": "network",
+    "caption": "DHCP Activity",
+    "file": "events/network/dhcp_activity.json"
+  },
+  {
+    "class_uid": 3,
+    "name": "dns_activity",
+    "category": "network",
+    "caption": "DNS Activity",
+    "file": "events/network/dns_activity.json"
+  },
+  {
+    "class_uid": 9,
+    "name": "email_activity",
+    "category": "network",
+    "caption": "Email Activity",
+    "file": "events/network/email_activity.json"
+  },
+  {
+    "class_uid": 11,
+    "name": "email_file_activity",
+    "category": "network",
+    "caption": "Email File Activity",
+    "file": "events/network/email_file_activity.json"
+  },
+  {
+    "class_uid": 12,
+    "name": "email_url_activity",
+    "category": "network",
+    "caption": "Email URL Activity",
+    "file": "events/network/email_url_activity.json"
+  },
+  {
+    "class_uid": 8,
+    "name": "ftp_activity",
+    "category": "network",
+    "caption": "FTP Activity",
+    "file": "events/network/ftp_activity.json"
+  },
+  {
+    "class_uid": 2,
+    "name": "http_activity",
+    "category": "network",
+    "caption": "HTTP Activity",
+    "file": "events/network/http_activity.json"
+  },
+  {
+    "class_uid": 1,
+    "name": "network_activity",
+    "category": "network",
+    "caption": "Network Activity",
+    "file": "events/network/network_activity.json"
+  },
+  {
+    "class_uid": 10,
+    "name": "network_file_activity",
+    "category": "network",
+    "caption": "Network File Activity",
+    "file": "events/network/network_file_activity.json"
+  },
+  {
+    "class_uid": 13,
+    "name": "ntp_activity",
+    "category": "network",
+    "caption": "NTP Activity",
+    "file": "events/network/ntp_activity.json"
+  },
+  {
+    "class_uid": 5,
+    "name": "rdp_activity",
+    "category": "network",
+    "caption": "RDP Activity",
+    "file": "events/network/rdp_activity.json"
+  },
+  {
+    "class_uid": 6,
+    "name": "smb_activity",
+    "category": "network",
+    "caption": "SMB Activity",
+    "file": "events/network/smb_activity.json"
+  },
+  {
+    "class_uid": 7,
+    "name": "ssh_activity",
+    "category": "network",
+    "caption": "SSH Activity",
+    "file": "events/network/ssh_activity.json"
+  },
+  {
+    "class_uid": 14,
+    "name": "tunnel_activity",
+    "category": "network",
+    "caption": "Tunnel Activity",
+    "file": "events/network/tunnel_activity.json"
+  },
+  {
+    "class_uid": 2,
+    "name": "file_remediation_activity",
+    "category": "remediation_activity",
+    "caption": "File Remediation Activity",
+    "file": "events/remediation/file_remediation_activity.json"
+  },
+  {
+    "class_uid": 4,
+    "name": "network_remediation_activity",
+    "category": "remediation_activity",
+    "caption": "Network Remediation Activity",
+    "file": "events/remediation/network_remediation_activity.json"
+  },
+  {
+    "class_uid": 3,
+    "name": "process_remediation_activity",
+    "category": "remediation_activity",
+    "caption": "Process Remediation Activity",
+    "file": "events/remediation/process_remediation_activity.json"
+  },
+  {
+    "class_uid": 1,
+    "name": "remediation_activity",
+    "category": "remediation",
+    "caption": "Remediation Activity",
+    "file": "events/remediation/remediation_activity.json"
+  },
+  {
+    "class_uid": 8,
+    "name": "event_log_actvity",
+    "category": "system",
+    "caption": "Event Log Activity",
+    "file": "events/system/event_log_activity.json"
+  },
+  {
+    "class_uid": 1,
+    "name": "file_activity",
+    "category": "system",
+    "caption": "File System Activity",
+    "file": "events/system/file_activity.json"
+  },
+  {
+    "class_uid": 3,
+    "name": "kernel_activity",
+    "category": "system",
+    "caption": "Kernel Activity",
+    "file": "events/system/kernel_activity.json"
+  },
+  {
+    "class_uid": 2,
+    "name": "kernel_extension_activity",
+    "category": "system",
+    "caption": "Kernel Extension Activity",
+    "file": "events/system/kernel_extension_activity.json"
+  },
+  {
+    "class_uid": 4,
+    "name": "memory_activity",
+    "category": "system",
+    "caption": "Memory Activity",
+    "file": "events/system/memory_activity.json"
+  },
+  {
+    "class_uid": 5,
+    "name": "module_activity",
+    "category": "system",
+    "caption": "Module Activity",
+    "file": "events/system/module_activity.json"
+  },
+  {
+    "class_uid": 7,
+    "name": "process_activity",
+    "category": "system",
+    "caption": "Process Activity",
+    "file": "events/system/process_activity.json"
+  },
+  {
+    "class_uid": 6,
+    "name": "scheduled_job_activity",
+    "category": "system",
+    "caption": "Scheduled Job Activity",
+    "file": "events/system/scheduled_job_activity.json"
+  },
+  {
+    "class_uid": 9,
+    "name": "script_activity",
+    "category": "system",
+    "caption": "Script Activity",
+    "file": "events/system/script_activity.json"
+  },
+  {
+    "class_uid": 2,
+    "name": "airborne_broadcast_activity",
+    "category": "unmanned_systems",
+    "caption": "Airborne Broadcast Activity",
+    "file": "events/unmanned_systems/airborne_broadcast_activity.json"
+  },
+  {
+    "class_uid": 1,
+    "name": "drone_flights_activity",
+    "category": "unmanned_systems",
+    "caption": "Drone Flights Activity",
+    "file": "events/unmanned_systems/drone_flights_activity.json"
+  }
+]
